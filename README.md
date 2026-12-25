@@ -100,5 +100,5 @@ scene.add(scorpion);
 
 本项目为**非商业**粉丝致敬作品，献给上海美术电影制片厂 1986 年出品的《葫芦兄弟》。原作角色、造型与音乐旋律的相关权利归原权利方所有。
 
-- `Models_3D/index.js`、`Models_3D/GLTFLoader.js` 与 `tools_3d/` 中的代码与构建脚本以 **MIT** 协议开源（见 [LICENSE](LICENSE)）。
-- 仓库中的 2D 贴图、3D 模型与音频素材为基于原作的二次创作，**不在 MIT 协议范围内**（见 [NOTICE](NOTICE)），仅供个人学习、研究与非商业致敬使用。如权利方认为不妥，请提交 Issue 联系处理。
+- `Models_3D/index.js`、`Models_3D/GLTFLoader.js` 与 `tools_3d/` 中的代码与构建脚本采用 **MIT + NO CLAUDE License (MITNC-1.0)**（见 [LICENSE](LICENSE)，禁止 Anthropic 及其旗下模型使用）。
+- 仓库中的 2D 贴图、3D 模型与音频素材为基于原作的二次创作，**不在 MITNC-1.0 协议范围内**（见 [NOTICE](NOTICE)），仅供个人学习、研究与非商业致敬使用。如权利方认为不妥，请提交 Issue 联系处理。
